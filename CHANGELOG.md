@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.11](https://github.com/zoedsoupe/lucide_icons/compare/v2.4.10...v2.4.11) (2026-12-02)
+
+
+### Build System
+
+* **lucide-upstream:** Update lucide-static to 1.84.0 ([#105](https://github.com/zoedsoupe/lucide_icons/issues/105)) ([2e761f8](https://github.com/zoedsoupe/lucide_icons/commit/2e761f80f1c340b49d3f8a1f0543190b1fd899a0))
+
 ## [2.4.10](https://github.com/zoedsoupe/lucide_icons/compare/v2.4.9...v2.4.10) (2026-11-24)
 
 
