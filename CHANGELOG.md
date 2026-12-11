@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.4.12](https://github.com/zoedsoupe/lucide_icons/compare/v2.4.11...v2.4.12) (2026-12-11)
+
+
+### Build System
+
+* **lucide-upstream:** Update lucide-static to 1.88.0 ([#107](https://github.com/zoedsoupe/lucide_icons/issues/107)) ([98a7a69](https://github.com/zoedsoupe/lucide_icons/commit/98a7a696dd82e61f89ff37218026cb048e003d06))
+* Update lucide-static from 1.84.0 to 1.88.0 ([98a7a69](https://github.com/zoedsoupe/lucide_icons/commit/98a7a696dd82e61f89ff37218026cb048e003d06))
+
 ## [2.4.11](https://github.com/zoedsoupe/lucide_icons/compare/v2.4.10...v2.4.11) (2026-12-02)
 
 
