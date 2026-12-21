@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.4.13](https://github.com/zoedsoupe/lucide_icons/compare/v2.4.12...v2.4.13) (2026-12-21)
+
+
+### Documentation
+
+* **sponsors:** add GitHub Sponsors section and perks ([5a92402](https://github.com/zoedsoupe/lucide_icons/commit/5a92402e29810e8eac7e3d3164a64d160f5a5171))
+
+
+### Build System
+
+* **lucide-upstream:** Update lucide-static to 1.91.0 ([#109](https://github.com/zoedsoupe/lucide_icons/issues/109)) ([6cfeb9b](https://github.com/zoedsoupe/lucide_icons/commit/6cfeb9b608310d3c48a85796fc04a2bf79288335))
+* **lucide-upstream:** Update lucide-static to 1.94.0 ([#111](https://github.com/zoedsoupe/lucide_icons/issues/111)) ([3ed01cd](https://github.com/zoedsoupe/lucide_icons/commit/3ed01cd21ece0d7f420f8b9ab06d1300facdd4b9))
+
 ## [2.4.12](https://github.com/zoedsoupe/lucide_icons/compare/v2.4.11...v2.4.12) (2026-12-11)
 
 
