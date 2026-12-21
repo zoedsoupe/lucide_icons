@@ -66,7 +66,10 @@ defmodule Lucideicons.MixProject do
       files:
         ~w(lib/lucide_icons lib/lucide_icons.ex priv .formatter.exs mix.exs README.md LICENSE),
       licenses: ["BSD-3-Clause"],
-      links: %{"GitHub" => @github_url}
+      links: %{
+        "GitHub" => @github_url,
+        "Sponsor" => "https://github.com/sponsors/zoedsoupe"
+      }
     }
   end
 end

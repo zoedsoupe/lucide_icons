@@ -38,3 +38,11 @@ Then run `mix deps.get`.
 where `alert_triangle` refers to a specific icon name.
 
 > Icon names can be retrieved from `Lucideicons.icon_names/0`
+
+## Sponsors
+
+<p align="center">
+  <a href="https://github.com/sponsors/zoedsoupe">
+    <img src="https://raw.githubusercontent.com/zoedsoupe/zoedsoupe/master/sponsorkit/sponsors.svg" alt="Sponsors" />
+  </a>
+</p>
